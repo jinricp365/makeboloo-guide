@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jinricp365.github.io/makeboloo-guide/sitemap.xml
